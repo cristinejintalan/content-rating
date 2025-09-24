@@ -26,7 +26,10 @@ class ContentRating extends Component {
     return (
       <div className="content-rating">
         <p>
-         //Text Here
+        lorem ipsum lorem ipsumlorem ipsum
+        lorem ipsum lorem ipsumlorem ipsum
+        lorem ipsum lorem ipsumlorem ipsum
+        lorem ipsum lorem ipsumlorem ipsum
         </p>
         <div className="rating-buttons"> 
           <button className="like-button" onClick={this.handleLike}>
